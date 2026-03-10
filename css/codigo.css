@@ -1,6 +1,6 @@
 /* Reseteo básico para eliminar márgenes por defecto */
 * {
-    margin: 0;
+    margin: 50px;
     padding: 0;
     box-sizing: border-box;
 }
