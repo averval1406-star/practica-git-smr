@@ -1,0 +1,33 @@
+/* Reseteo básico para eliminar márgenes por defecto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos para el cuerpo de la página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+/* Estilos para el título principal (Añadido en la Parte 1) */
+h1 {
+    color: #2c3e50;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Estilos para el subtítulo (Añadido en la Parte 3) */
+h2 {
+    color: #3498db;
+    font-size: 1.5rem;
+    font-weight: normal;
+}
